@@ -1,0 +1,4 @@
+interface:
+  display_name: "5YearsWillCompany"
+  short_description: "筛选日经225全部成分股中连续五财年盈利的公司并评估买入机会"
+  default_prompt: "使用 $5-years-will-company 筛选日经225中连续五财年盈利的公司，并列出盈利质量、估值和买入条件。"
