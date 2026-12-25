@@ -1,0 +1,4 @@
+interface:
+  display_name: 股票持仓分析20261209
+  short_description: 核对持仓价量、止损、减仓、加仓条件及组合回撤
+  default_prompt: 请使用股票持仓分析20261209，按本金安全优先原则分析我最新提供的持仓。

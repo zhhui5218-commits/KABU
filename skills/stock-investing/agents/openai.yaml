@@ -1,0 +1,5 @@
+interface:
+  display_name: "美日股票研究与交易复盘"
+  short_description: "按个人风险预算研究美日持仓、筛选成长与趋势机会，并记录退出和复盘依据"
+  default_prompt: "使用 $stock-investing 更新我的持仓研究和风险预算，给出退出优先级及符合条件的新股票候选。"
+
